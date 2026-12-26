@@ -1,0 +1,2 @@
+include ':app', ':wifi-sdk'
+rootProject.name = 'wifi-connection'
